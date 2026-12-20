@@ -669,6 +669,7 @@ textarea.form-control {
 
   .nav-link {
     padding: 9px 0;
+    text-align: center;
   }
 }
 
@@ -778,4 +779,21 @@ textarea.form-control {
     min-width: 68px;
     font-size: .66rem;
   }
+}
+
+/* footer logo */
+
+.footer-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+/* Description footer */
+.footer-description {
+  max-width: 300px;
+  margin-bottom: 0;
+  color: #ccc;
+  font-size: 14px;
+  line-height: 1.7;
 }
