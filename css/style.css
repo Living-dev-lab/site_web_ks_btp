@@ -563,40 +563,43 @@ textarea.form-control {
   line-height: 1.5;
 }
 
-/* Footer */
+/* =========================================
+   FOOTER - DESIGN PROFESSIONNEL
+========================================= */
+
 .site-footer {
-  padding: 35px 0;
+  padding: 50px 0 35px;
   color: white;
   background: var(--navy-dark);
 }
 
-.footer-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  color: white;
-  font-size: 1.65rem;
-  font-weight: 800;
-  line-height: 1;
+/* Logo */
+
+.footer-logo {
+  width: 125px;
+  height: 80px;
+  object-fit: contain;
+  margin-left: 0;
 }
 
-.footer-brand i {
-  color: var(--gold);
-  font-size: 2.3rem;
+/* Description */
+
+.footer-description {
+  max-width: 310px;
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, .75);
+  font-size: .85rem;
+  line-height: 1.8;
 }
 
-.footer-brand small {
-  display: block;
-  margin-top: 5px;
-  font-size: .45rem;
-  letter-spacing: .5px;
-}
+/* Liens */
 
 .footer-links {
   display: flex;
   justify-content: center;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 22px;
+  gap: 25px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -604,30 +607,53 @@ textarea.form-control {
 
 .footer-links a {
   color: rgba(255, 255, 255, .85);
-  font-size: .8rem;
+  font-size: .85rem;
+  font-weight: 600;
+  transition: .3s ease;
 }
 
-.footer-links a:hover,
-.social-links a:hover {
+.footer-links a:hover {
   color: var(--gold);
+}
+
+/* Réseaux sociaux et copyright */
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 18px;
 }
 
 .social-links {
   display: flex;
-  justify-content: center;
-  gap: 13px;
-  margin-bottom: 10px;
+  align-items: center;
+  gap: 18px;
+  margin: 0;
 }
 
 .social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   color: white;
-  font-size: 1.1rem;
+  font-size: 1.25rem;
+  transition: .3s ease;
 }
+
+.social-links a:hover {
+  color: var(--gold);
+  transform: translateY(-3px);
+}
+
+/* Copyright */
 
 .copyright {
   color: rgba(255, 255, 255, .65);
-  font-size: .65rem;
+  font-size: .68rem;
+  text-align: right;
 }
+
 
 .back-to-top {
   position: fixed;
@@ -784,8 +810,8 @@ textarea.form-control {
 /* footer logo */
 
 .footer-logo {
-  width: 100px;
-  height: 100px;
+  width: 80px;
+  height: 50px;
   object-fit: contain;
 }
 
@@ -796,4 +822,80 @@ textarea.form-control {
   color: #ccc;
   font-size: 14px;
   line-height: 1.7;
+}
+
+/* =========================================
+   FOOTER RESPONSIVE
+========================================= */
+
+@media (max-width: 991.98px) {
+
+  .footer-right {
+    align-items: center;
+  }
+
+  .footer-description {
+    margin: 0 auto;
+  }
+
+}
+
+@media (max-width: 767.98px) {
+
+  .site-footer {
+    padding: 40px 0 30px;
+  }
+
+  .footer-logo {
+    margin: 0 auto 15px;
+  }
+
+  .footer-description {
+    max-width: 290px;
+    font-size: .82rem;
+    text-align: center;
+  }
+
+  .footer-links {
+    gap: 25px;
+    justify-content: center;
+  }
+
+  .footer-links a {
+    font-size: .82rem;
+  }
+
+  .footer-right {
+    gap: 18px;
+  }
+
+  .social-links {
+    gap: 22px;
+  }
+
+  .social-links a {
+    font-size: 1.3rem;
+  }
+
+  .copyright {
+    text-align: center;
+    line-height: 1.7;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .footer-links {
+    gap: 18px;
+  }
+
+  .footer-description {
+    font-size: .78rem;
+  }
+
+  .copyright {
+    font-size: .62rem;
+  }
+
 }
